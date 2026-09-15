@@ -1,0 +1,5 @@
+proyecto/src/V1_secuencial
+proyecto/src/V2_openmp
+proyecto/src/V3_cuda
+__pycache__/
+.ipynb_checkpoints/
