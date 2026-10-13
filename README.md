@@ -45,14 +45,14 @@ Repositorio de  equipo 10 para las practicas 1 - 6 y el proyecto integrador.
 ### Lobato Ramírez Ulises Uriel
 | Campo | Valor |
 | :--- | :--- |
-| **Modelo de CPU** | |
-| **Núcleos físicos / hilos lógicos** |  |
-| **Frecuencia base / turbo** | |
-| **Caché L1/L2/L3** | |
-| **Memoria RAM** | |
-| **Extensiones vectoriales** |  |
-| **Sistema operativo y kernel** |  |
-| **Compilador** |  |
-| **Python/NumPy / BLAS** |  |
-| **GPU (si hay)** |  |
-| **Condiciones** | |
+| **Modelo de CPU** | Intel Core i5-8365U |
+| **Núcleos físicos / hilos lógicos** | 4 / 8 |
+| **Frecuencia base / turbo** | 1.60 GHz (Base reportada: 1.90 GHz) / ~4.10 GHz (Turbo) |
+| **Caché L1/L2/L3** | 256 KB total / 1.0 MB / 6.0 MB compartida |
+| **Memoria RAM** | 16.0 GB DDR4 (2400 MT/s) |
+| **Extensiones vectoriales** | AVX2, FMA, SSE4.2 (Arquitectura Whiskey Lake) |
+| **Sistema operativo y kernel** | Windows 11 (Host) / [Ubuntu 24.04 en VirtualBox] |
+| **Compilador** | gcc (Ubuntu 13.3.0) |
+| **Python/NumPy / BLAS** | Python 3.12.3 / Numpy 2.5.3 |
+| **GPU (si hay)** | Intel UHD Graphics 620 (Local, sin soporte CUDA) / Colab T4 (16 GB) para Parte E |
+| **Condiciones** | Laptop conectada a la corriente, modo rendimiento, sin otras aplicaciones pesadas abiertas |
